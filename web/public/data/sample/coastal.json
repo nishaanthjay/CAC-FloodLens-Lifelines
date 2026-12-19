@@ -3,7 +3,7 @@
  "mode": "NOWCAST",
  "stale": false,
  "stale_after_hours": 3,
- "generated_at": "2026-12-18T23:02Z",
+ "generated_at": "2026-12-19T02:33Z",
  "datum": "NAVD88, metres",
  "source": "NOAA CO-OPS (api.tidesandcurrents.noaa.gov)",
  "caveats": [
@@ -21,43 +21,16 @@
    "name": "Wilmington",
    "has_observations": true,
    "riverine_influence": true,
-   "latest_observed_time": "2026-12-18T22:00Z",
+   "latest_observed_time": "2026-12-19T02:00Z",
    "stale": false,
-   "latest_residual_m": 0.042,
-   "latest_residual_time": "2026-12-18T22:00Z",
+   "latest_residual_m": 0.045,
+   "latest_residual_time": "2026-12-19T02:00Z",
    "hourly": [
-    {
-     "t": "2026-12-16T23:00Z",
-     "tide_pred_m_navd88": -0.323,
-     "observed_m_navd88": -0.493,
-     "residual_m": -0.17,
-     "mode": "NOWCAST",
-     "synthetic": false,
-     "stale": true
-    },
-    {
-     "t": "2026-12-17T00:00Z",
-     "tide_pred_m_navd88": -0.569,
-     "observed_m_navd88": -0.693,
-     "residual_m": -0.124,
-     "mode": "NOWCAST",
-     "synthetic": false,
-     "stale": true
-    },
-    {
-     "t": "2026-12-17T01:00Z",
-     "tide_pred_m_navd88": -0.694,
-     "observed_m_navd88": -0.812,
-     "residual_m": -0.118,
-     "mode": "NOWCAST",
-     "synthetic": false,
-     "stale": true
-    },
     {
      "t": "2026-12-17T02:00Z",
      "tide_pred_m_navd88": -0.706,
-     "observed_m_navd88": -0.745,
-     "residual_m": -0.039,
+     "observed_m_navd88": -0.681,
+     "residual_m": 0.025,
      "mode": "NOWCAST",
      "synthetic": false,
      "stale": true
@@ -447,7 +420,7 @@
      "residual_m": 0.126,
      "mode": "NOWCAST",
      "synthetic": false,
-     "stale": false
+     "stale": true
     },
     {
      "t": "2026-12-18T22:00Z",
@@ -456,513 +429,545 @@
      "residual_m": 0.042,
      "mode": "NOWCAST",
      "synthetic": false,
-     "stale": false
+     "stale": true
     },
     {
      "t": "2026-12-18T23:00Z",
-     "tide_pred_m_navd88": 0.136
+     "tide_pred_m_navd88": 0.136,
+     "observed_m_navd88": 0.09,
+     "residual_m": -0.046,
+     "mode": "NOWCAST",
+     "synthetic": false,
+     "stale": true
     },
     {
      "t": "2026-12-19T00:00Z",
      "tide_pred_m_navd88": -0.162,
-     "outlook_total_m_navd88": -0.12,
-     "mode": "OUTLOOK-PERSISTENCE",
-     "synthetic": true
+     "observed_m_navd88": -0.198,
+     "residual_m": -0.036,
+     "mode": "NOWCAST",
+     "synthetic": false,
+     "stale": false
     },
     {
      "t": "2026-12-19T01:00Z",
      "tide_pred_m_navd88": -0.457,
-     "outlook_total_m_navd88": -0.415,
-     "mode": "OUTLOOK-PERSISTENCE",
-     "synthetic": true
+     "observed_m_navd88": -0.458,
+     "residual_m": -0.001,
+     "mode": "NOWCAST",
+     "synthetic": false,
+     "stale": false
     },
     {
      "t": "2026-12-19T02:00Z",
      "tide_pred_m_navd88": -0.668,
-     "outlook_total_m_navd88": -0.626,
-     "mode": "OUTLOOK-PERSISTENCE",
-     "synthetic": true
+     "observed_m_navd88": -0.623,
+     "residual_m": 0.045,
+     "mode": "NOWCAST",
+     "synthetic": false,
+     "stale": false
     },
     {
      "t": "2026-12-19T03:00Z",
      "tide_pred_m_navd88": -0.771,
-     "outlook_total_m_navd88": -0.729,
+     "outlook_total_m_navd88": -0.726,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T04:00Z",
      "tide_pred_m_navd88": -0.762,
-     "outlook_total_m_navd88": -0.72,
+     "outlook_total_m_navd88": -0.717,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T05:00Z",
      "tide_pred_m_navd88": -0.582,
-     "outlook_total_m_navd88": -0.54,
+     "outlook_total_m_navd88": -0.537,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T06:00Z",
      "tide_pred_m_navd88": -0.204,
-     "outlook_total_m_navd88": -0.162,
+     "outlook_total_m_navd88": -0.159,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T07:00Z",
      "tide_pred_m_navd88": 0.204,
-     "outlook_total_m_navd88": 0.246,
+     "outlook_total_m_navd88": 0.249,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T08:00Z",
      "tide_pred_m_navd88": 0.446,
-     "outlook_total_m_navd88": 0.488,
+     "outlook_total_m_navd88": 0.491,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T09:00Z",
      "tide_pred_m_navd88": 0.518,
-     "outlook_total_m_navd88": 0.56,
+     "outlook_total_m_navd88": 0.563,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T10:00Z",
      "tide_pred_m_navd88": 0.498,
-     "outlook_total_m_navd88": 0.54,
+     "outlook_total_m_navd88": 0.543,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T11:00Z",
      "tide_pred_m_navd88": 0.378,
-     "outlook_total_m_navd88": 0.42,
+     "outlook_total_m_navd88": 0.423,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T12:00Z",
      "tide_pred_m_navd88": 0.15,
-     "outlook_total_m_navd88": 0.192,
+     "outlook_total_m_navd88": 0.195,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T13:00Z",
      "tide_pred_m_navd88": -0.122,
-     "outlook_total_m_navd88": -0.08,
+     "outlook_total_m_navd88": -0.077,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T14:00Z",
      "tide_pred_m_navd88": -0.361,
-     "outlook_total_m_navd88": -0.319,
+     "outlook_total_m_navd88": -0.316,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T15:00Z",
      "tide_pred_m_navd88": -0.535,
-     "outlook_total_m_navd88": -0.493,
+     "outlook_total_m_navd88": -0.49,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T16:00Z",
      "tide_pred_m_navd88": -0.643,
-     "outlook_total_m_navd88": -0.601,
+     "outlook_total_m_navd88": -0.598,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T17:00Z",
      "tide_pred_m_navd88": -0.634,
-     "outlook_total_m_navd88": -0.592,
+     "outlook_total_m_navd88": -0.589,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T18:00Z",
      "tide_pred_m_navd88": -0.417,
-     "outlook_total_m_navd88": -0.375,
+     "outlook_total_m_navd88": -0.372,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T19:00Z",
      "tide_pred_m_navd88": -0.051,
-     "outlook_total_m_navd88": -0.009,
+     "outlook_total_m_navd88": -0.006,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T20:00Z",
      "tide_pred_m_navd88": 0.25,
-     "outlook_total_m_navd88": 0.292,
+     "outlook_total_m_navd88": 0.295,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T21:00Z",
      "tide_pred_m_navd88": 0.38,
-     "outlook_total_m_navd88": 0.422,
+     "outlook_total_m_navd88": 0.425,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T22:00Z",
      "tide_pred_m_navd88": 0.394,
-     "outlook_total_m_navd88": 0.436,
+     "outlook_total_m_navd88": 0.439,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T23:00Z",
      "tide_pred_m_navd88": 0.31,
-     "outlook_total_m_navd88": 0.352,
+     "outlook_total_m_navd88": 0.355,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T00:00Z",
      "tide_pred_m_navd88": 0.097,
-     "outlook_total_m_navd88": 0.139,
+     "outlook_total_m_navd88": 0.142,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T01:00Z",
      "tide_pred_m_navd88": -0.202,
-     "outlook_total_m_navd88": -0.16,
+     "outlook_total_m_navd88": -0.157,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T02:00Z",
      "tide_pred_m_navd88": -0.493,
-     "outlook_total_m_navd88": -0.451,
+     "outlook_total_m_navd88": -0.448,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T03:00Z",
      "tide_pred_m_navd88": -0.702,
-     "outlook_total_m_navd88": -0.66,
+     "outlook_total_m_navd88": -0.657,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T04:00Z",
      "tide_pred_m_navd88": -0.811,
-     "outlook_total_m_navd88": -0.769,
+     "outlook_total_m_navd88": -0.766,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T05:00Z",
      "tide_pred_m_navd88": -0.801,
-     "outlook_total_m_navd88": -0.759,
+     "outlook_total_m_navd88": -0.756,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T06:00Z",
      "tide_pred_m_navd88": -0.593,
-     "outlook_total_m_navd88": -0.551,
+     "outlook_total_m_navd88": -0.548,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T07:00Z",
      "tide_pred_m_navd88": -0.18,
-     "outlook_total_m_navd88": -0.138,
+     "outlook_total_m_navd88": -0.135,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T08:00Z",
      "tide_pred_m_navd88": 0.245,
-     "outlook_total_m_navd88": 0.287,
+     "outlook_total_m_navd88": 0.29,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T09:00Z",
      "tide_pred_m_navd88": 0.489,
-     "outlook_total_m_navd88": 0.531,
+     "outlook_total_m_navd88": 0.534,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T10:00Z",
      "tide_pred_m_navd88": 0.568,
-     "outlook_total_m_navd88": 0.61,
+     "outlook_total_m_navd88": 0.613,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T11:00Z",
      "tide_pred_m_navd88": 0.552,
-     "outlook_total_m_navd88": 0.594,
+     "outlook_total_m_navd88": 0.597,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T12:00Z",
      "tide_pred_m_navd88": 0.429,
-     "outlook_total_m_navd88": 0.471,
+     "outlook_total_m_navd88": 0.474,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T13:00Z",
      "tide_pred_m_navd88": 0.2,
-     "outlook_total_m_navd88": 0.242,
+     "outlook_total_m_navd88": 0.245,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T14:00Z",
      "tide_pred_m_navd88": -0.073,
-     "outlook_total_m_navd88": -0.031,
+     "outlook_total_m_navd88": -0.028,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T15:00Z",
      "tide_pred_m_navd88": -0.325,
-     "outlook_total_m_navd88": -0.283,
+     "outlook_total_m_navd88": -0.28,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T16:00Z",
      "tide_pred_m_navd88": -0.531,
-     "outlook_total_m_navd88": -0.489,
+     "outlook_total_m_navd88": -0.486,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T17:00Z",
      "tide_pred_m_navd88": -0.681,
-     "outlook_total_m_navd88": -0.639,
+     "outlook_total_m_navd88": -0.636,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T18:00Z",
      "tide_pred_m_navd88": -0.693,
-     "outlook_total_m_navd88": -0.651,
+     "outlook_total_m_navd88": -0.648,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T19:00Z",
      "tide_pred_m_navd88": -0.465,
-     "outlook_total_m_navd88": -0.423,
+     "outlook_total_m_navd88": -0.42,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T20:00Z",
      "tide_pred_m_navd88": -0.084,
-     "outlook_total_m_navd88": -0.042,
+     "outlook_total_m_navd88": -0.039,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T21:00Z",
      "tide_pred_m_navd88": 0.219,
-     "outlook_total_m_navd88": 0.261,
+     "outlook_total_m_navd88": 0.264,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T22:00Z",
      "tide_pred_m_navd88": 0.356,
-     "outlook_total_m_navd88": 0.398,
+     "outlook_total_m_navd88": 0.401,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T23:00Z",
      "tide_pred_m_navd88": 0.382,
-     "outlook_total_m_navd88": 0.424,
+     "outlook_total_m_navd88": 0.427,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T00:00Z",
      "tide_pred_m_navd88": 0.298,
-     "outlook_total_m_navd88": 0.34,
+     "outlook_total_m_navd88": 0.343,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T01:00Z",
      "tide_pred_m_navd88": 0.078,
-     "outlook_total_m_navd88": 0.12,
+     "outlook_total_m_navd88": 0.123,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T02:00Z",
      "tide_pred_m_navd88": -0.226,
-     "outlook_total_m_navd88": -0.184,
+     "outlook_total_m_navd88": -0.181,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T03:00Z",
      "tide_pred_m_navd88": -0.517,
-     "outlook_total_m_navd88": -0.475,
+     "outlook_total_m_navd88": -0.472,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T04:00Z",
      "tide_pred_m_navd88": -0.732,
-     "outlook_total_m_navd88": -0.69,
+     "outlook_total_m_navd88": -0.687,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T05:00Z",
      "tide_pred_m_navd88": -0.854,
-     "outlook_total_m_navd88": -0.812,
+     "outlook_total_m_navd88": -0.809,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T06:00Z",
      "tide_pred_m_navd88": -0.845,
-     "outlook_total_m_navd88": -0.803,
+     "outlook_total_m_navd88": -0.8,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T07:00Z",
      "tide_pred_m_navd88": -0.609,
-     "outlook_total_m_navd88": -0.567,
+     "outlook_total_m_navd88": -0.564,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T08:00Z",
      "tide_pred_m_navd88": -0.16,
-     "outlook_total_m_navd88": -0.118,
+     "outlook_total_m_navd88": -0.115,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T09:00Z",
      "tide_pred_m_navd88": 0.277,
-     "outlook_total_m_navd88": 0.319,
+     "outlook_total_m_navd88": 0.322,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T10:00Z",
      "tide_pred_m_navd88": 0.524,
-     "outlook_total_m_navd88": 0.566,
+     "outlook_total_m_navd88": 0.569,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T11:00Z",
      "tide_pred_m_navd88": 0.615,
-     "outlook_total_m_navd88": 0.657,
+     "outlook_total_m_navd88": 0.66,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T12:00Z",
      "tide_pred_m_navd88": 0.608,
-     "outlook_total_m_navd88": 0.65,
+     "outlook_total_m_navd88": 0.653,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T13:00Z",
      "tide_pred_m_navd88": 0.484,
-     "outlook_total_m_navd88": 0.526,
+     "outlook_total_m_navd88": 0.529,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T14:00Z",
      "tide_pred_m_navd88": 0.25,
-     "outlook_total_m_navd88": 0.292,
+     "outlook_total_m_navd88": 0.295,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T15:00Z",
      "tide_pred_m_navd88": -0.03,
-     "outlook_total_m_navd88": 0.012,
+     "outlook_total_m_navd88": 0.015,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T16:00Z",
      "tide_pred_m_navd88": -0.3,
-     "outlook_total_m_navd88": -0.258,
+     "outlook_total_m_navd88": -0.255,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T17:00Z",
      "tide_pred_m_navd88": -0.544,
-     "outlook_total_m_navd88": -0.502,
+     "outlook_total_m_navd88": -0.499,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T18:00Z",
      "tide_pred_m_navd88": -0.736,
-     "outlook_total_m_navd88": -0.694,
+     "outlook_total_m_navd88": -0.691,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T19:00Z",
      "tide_pred_m_navd88": -0.758,
-     "outlook_total_m_navd88": -0.716,
+     "outlook_total_m_navd88": -0.713,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T20:00Z",
      "tide_pred_m_navd88": -0.508,
-     "outlook_total_m_navd88": -0.466,
+     "outlook_total_m_navd88": -0.463,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T21:00Z",
      "tide_pred_m_navd88": -0.112,
-     "outlook_total_m_navd88": -0.07,
+     "outlook_total_m_navd88": -0.067,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T22:00Z",
      "tide_pred_m_navd88": 0.195,
-     "outlook_total_m_navd88": 0.237,
+     "outlook_total_m_navd88": 0.24,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T23:00Z",
      "tide_pred_m_navd88": 0.345,
-     "outlook_total_m_navd88": 0.387,
+     "outlook_total_m_navd88": 0.39,
+     "mode": "OUTLOOK-PERSISTENCE",
+     "synthetic": true
+    },
+    {
+     "t": "2026-12-22T00:00Z",
+     "tide_pred_m_navd88": 0.386,
+     "outlook_total_m_navd88": 0.431,
+     "mode": "OUTLOOK-PERSISTENCE",
+     "synthetic": true
+    },
+    {
+     "t": "2026-12-22T01:00Z",
+     "tide_pred_m_navd88": 0.3,
+     "outlook_total_m_navd88": 0.345,
+     "mode": "OUTLOOK-PERSISTENCE",
+     "synthetic": true
+    },
+    {
+     "t": "2026-12-22T02:00Z",
+     "tide_pred_m_navd88": 0.069,
+     "outlook_total_m_navd88": 0.114,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     }
@@ -973,43 +978,16 @@
    "name": "Wrightsville Beach",
    "has_observations": true,
    "riverine_influence": false,
-   "latest_observed_time": "2026-12-18T22:00Z",
+   "latest_observed_time": "2026-12-19T02:00Z",
    "stale": false,
-   "latest_residual_m": -0.027,
-   "latest_residual_time": "2026-12-18T22:00Z",
+   "latest_residual_m": 0.165,
+   "latest_residual_time": "2026-12-19T02:00Z",
    "hourly": [
-    {
-     "t": "2026-12-16T23:00Z",
-     "tide_pred_m_navd88": -0.714,
-     "observed_m_navd88": -0.724,
-     "residual_m": -0.01,
-     "mode": "NOWCAST",
-     "synthetic": false,
-     "stale": true
-    },
-    {
-     "t": "2026-12-17T00:00Z",
-     "tide_pred_m_navd88": -0.7,
-     "observed_m_navd88": -0.616,
-     "residual_m": 0.084,
-     "mode": "NOWCAST",
-     "synthetic": false,
-     "stale": true
-    },
-    {
-     "t": "2026-12-17T01:00Z",
-     "tide_pred_m_navd88": -0.578,
-     "observed_m_navd88": -0.485,
-     "residual_m": 0.093,
-     "mode": "NOWCAST",
-     "synthetic": false,
-     "stale": true
-    },
     {
      "t": "2026-12-17T02:00Z",
      "tide_pred_m_navd88": -0.365,
-     "observed_m_navd88": -0.285,
-     "residual_m": 0.08,
+     "observed_m_navd88": -0.209,
+     "residual_m": 0.156,
      "mode": "NOWCAST",
      "synthetic": false,
      "stale": true
@@ -1399,7 +1377,7 @@
      "residual_m": -0.012,
      "mode": "NOWCAST",
      "synthetic": false,
-     "stale": false
+     "stale": true
     },
     {
      "t": "2026-12-18T22:00Z",
@@ -1408,513 +1386,545 @@
      "residual_m": -0.027,
      "mode": "NOWCAST",
      "synthetic": false,
-     "stale": false
+     "stale": true
     },
     {
      "t": "2026-12-18T23:00Z",
-     "tide_pred_m_navd88": -0.574
+     "tide_pred_m_navd88": -0.574,
+     "observed_m_navd88": -0.563,
+     "residual_m": 0.011,
+     "mode": "NOWCAST",
+     "synthetic": false,
+     "stale": true
     },
     {
      "t": "2026-12-19T00:00Z",
      "tide_pred_m_navd88": -0.745,
-     "outlook_total_m_navd88": -0.772,
-     "mode": "OUTLOOK-PERSISTENCE",
-     "synthetic": true
+     "observed_m_navd88": -0.683,
+     "residual_m": 0.062,
+     "mode": "NOWCAST",
+     "synthetic": false,
+     "stale": false
     },
     {
      "t": "2026-12-19T01:00Z",
      "tide_pred_m_navd88": -0.831,
-     "outlook_total_m_navd88": -0.858,
-     "mode": "OUTLOOK-PERSISTENCE",
-     "synthetic": true
+     "observed_m_navd88": -0.666,
+     "residual_m": 0.164,
+     "mode": "NOWCAST",
+     "synthetic": false,
+     "stale": false
     },
     {
      "t": "2026-12-19T02:00Z",
      "tide_pred_m_navd88": -0.785,
-     "outlook_total_m_navd88": -0.812,
-     "mode": "OUTLOOK-PERSISTENCE",
-     "synthetic": true
+     "observed_m_navd88": -0.62,
+     "residual_m": 0.165,
+     "mode": "NOWCAST",
+     "synthetic": false,
+     "stale": false
     },
     {
      "t": "2026-12-19T03:00Z",
      "tide_pred_m_navd88": -0.588,
-     "outlook_total_m_navd88": -0.615,
+     "outlook_total_m_navd88": -0.423,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T04:00Z",
      "tide_pred_m_navd88": -0.287,
-     "outlook_total_m_navd88": -0.314,
+     "outlook_total_m_navd88": -0.122,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T05:00Z",
      "tide_pred_m_navd88": 0.023,
-     "outlook_total_m_navd88": -0.004,
+     "outlook_total_m_navd88": 0.188,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T06:00Z",
      "tide_pred_m_navd88": 0.254,
-     "outlook_total_m_navd88": 0.227,
+     "outlook_total_m_navd88": 0.419,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T07:00Z",
      "tide_pred_m_navd88": 0.362,
-     "outlook_total_m_navd88": 0.335,
+     "outlook_total_m_navd88": 0.527,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T08:00Z",
      "tide_pred_m_navd88": 0.336,
-     "outlook_total_m_navd88": 0.309,
+     "outlook_total_m_navd88": 0.501,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T09:00Z",
      "tide_pred_m_navd88": 0.191,
-     "outlook_total_m_navd88": 0.164,
+     "outlook_total_m_navd88": 0.356,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T10:00Z",
      "tide_pred_m_navd88": -0.026,
-     "outlook_total_m_navd88": -0.053,
+     "outlook_total_m_navd88": 0.139,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T11:00Z",
      "tide_pred_m_navd88": -0.262,
-     "outlook_total_m_navd88": -0.289,
+     "outlook_total_m_navd88": -0.097,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T12:00Z",
      "tide_pred_m_navd88": -0.481,
-     "outlook_total_m_navd88": -0.508,
+     "outlook_total_m_navd88": -0.316,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T13:00Z",
      "tide_pred_m_navd88": -0.651,
-     "outlook_total_m_navd88": -0.678,
+     "outlook_total_m_navd88": -0.486,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T14:00Z",
      "tide_pred_m_navd88": -0.723,
-     "outlook_total_m_navd88": -0.75,
+     "outlook_total_m_navd88": -0.558,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T15:00Z",
      "tide_pred_m_navd88": -0.653,
-     "outlook_total_m_navd88": -0.68,
+     "outlook_total_m_navd88": -0.488,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T16:00Z",
      "tide_pred_m_navd88": -0.449,
-     "outlook_total_m_navd88": -0.476,
+     "outlook_total_m_navd88": -0.284,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T17:00Z",
      "tide_pred_m_navd88": -0.186,
-     "outlook_total_m_navd88": -0.213,
+     "outlook_total_m_navd88": -0.021,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T18:00Z",
      "tide_pred_m_navd88": 0.045,
-     "outlook_total_m_navd88": 0.018,
+     "outlook_total_m_navd88": 0.21,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T19:00Z",
      "tide_pred_m_navd88": 0.182,
-     "outlook_total_m_navd88": 0.155,
+     "outlook_total_m_navd88": 0.347,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T20:00Z",
      "tide_pred_m_navd88": 0.195,
-     "outlook_total_m_navd88": 0.168,
+     "outlook_total_m_navd88": 0.36,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T21:00Z",
      "tide_pred_m_navd88": 0.081,
-     "outlook_total_m_navd88": 0.054,
+     "outlook_total_m_navd88": 0.246,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T22:00Z",
      "tide_pred_m_navd88": -0.134,
-     "outlook_total_m_navd88": -0.161,
+     "outlook_total_m_navd88": 0.031,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-19T23:00Z",
      "tide_pred_m_navd88": -0.393,
-     "outlook_total_m_navd88": -0.42,
+     "outlook_total_m_navd88": -0.228,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T00:00Z",
      "tide_pred_m_navd88": -0.639,
-     "outlook_total_m_navd88": -0.666,
+     "outlook_total_m_navd88": -0.474,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T01:00Z",
      "tide_pred_m_navd88": -0.827,
-     "outlook_total_m_navd88": -0.854,
+     "outlook_total_m_navd88": -0.662,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T02:00Z",
      "tide_pred_m_navd88": -0.907,
-     "outlook_total_m_navd88": -0.934,
+     "outlook_total_m_navd88": -0.742,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T03:00Z",
      "tide_pred_m_navd88": -0.83,
-     "outlook_total_m_navd88": -0.857,
+     "outlook_total_m_navd88": -0.665,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T04:00Z",
      "tide_pred_m_navd88": -0.587,
-     "outlook_total_m_navd88": -0.614,
+     "outlook_total_m_navd88": -0.422,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T05:00Z",
      "tide_pred_m_navd88": -0.246,
-     "outlook_total_m_navd88": -0.273,
+     "outlook_total_m_navd88": -0.081,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T06:00Z",
      "tide_pred_m_navd88": 0.09,
-     "outlook_total_m_navd88": 0.063,
+     "outlook_total_m_navd88": 0.255,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T07:00Z",
      "tide_pred_m_navd88": 0.339,
-     "outlook_total_m_navd88": 0.312,
+     "outlook_total_m_navd88": 0.504,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T08:00Z",
      "tide_pred_m_navd88": 0.459,
-     "outlook_total_m_navd88": 0.432,
+     "outlook_total_m_navd88": 0.624,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T09:00Z",
      "tide_pred_m_navd88": 0.435,
-     "outlook_total_m_navd88": 0.408,
+     "outlook_total_m_navd88": 0.6,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T10:00Z",
      "tide_pred_m_navd88": 0.278,
-     "outlook_total_m_navd88": 0.251,
+     "outlook_total_m_navd88": 0.443,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T11:00Z",
      "tide_pred_m_navd88": 0.031,
-     "outlook_total_m_navd88": 0.004,
+     "outlook_total_m_navd88": 0.196,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T12:00Z",
      "tide_pred_m_navd88": -0.25,
-     "outlook_total_m_navd88": -0.277,
+     "outlook_total_m_navd88": -0.085,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T13:00Z",
      "tide_pred_m_navd88": -0.514,
-     "outlook_total_m_navd88": -0.541,
+     "outlook_total_m_navd88": -0.349,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T14:00Z",
      "tide_pred_m_navd88": -0.714,
-     "outlook_total_m_navd88": -0.741,
+     "outlook_total_m_navd88": -0.549,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T15:00Z",
      "tide_pred_m_navd88": -0.791,
-     "outlook_total_m_navd88": -0.818,
+     "outlook_total_m_navd88": -0.626,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T16:00Z",
      "tide_pred_m_navd88": -0.707,
-     "outlook_total_m_navd88": -0.734,
+     "outlook_total_m_navd88": -0.542,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T17:00Z",
      "tide_pred_m_navd88": -0.484,
-     "outlook_total_m_navd88": -0.511,
+     "outlook_total_m_navd88": -0.319,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T18:00Z",
      "tide_pred_m_navd88": -0.207,
-     "outlook_total_m_navd88": -0.234,
+     "outlook_total_m_navd88": -0.042,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T19:00Z",
      "tide_pred_m_navd88": 0.035,
-     "outlook_total_m_navd88": 0.008,
+     "outlook_total_m_navd88": 0.2,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T20:00Z",
      "tide_pred_m_navd88": 0.183,
-     "outlook_total_m_navd88": 0.156,
+     "outlook_total_m_navd88": 0.348,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T21:00Z",
      "tide_pred_m_navd88": 0.202,
-     "outlook_total_m_navd88": 0.175,
+     "outlook_total_m_navd88": 0.367,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T22:00Z",
      "tide_pred_m_navd88": 0.081,
-     "outlook_total_m_navd88": 0.054,
+     "outlook_total_m_navd88": 0.246,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-20T23:00Z",
      "tide_pred_m_navd88": -0.154,
-     "outlook_total_m_navd88": -0.181,
+     "outlook_total_m_navd88": 0.011,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T00:00Z",
      "tide_pred_m_navd88": -0.442,
-     "outlook_total_m_navd88": -0.469,
+     "outlook_total_m_navd88": -0.277,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T01:00Z",
      "tide_pred_m_navd88": -0.714,
-     "outlook_total_m_navd88": -0.741,
+     "outlook_total_m_navd88": -0.549,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T02:00Z",
      "tide_pred_m_navd88": -0.912,
-     "outlook_total_m_navd88": -0.939,
+     "outlook_total_m_navd88": -0.747,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T03:00Z",
      "tide_pred_m_navd88": -0.978,
-     "outlook_total_m_navd88": -1.005,
+     "outlook_total_m_navd88": -0.813,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T04:00Z",
      "tide_pred_m_navd88": -0.866,
-     "outlook_total_m_navd88": -0.893,
+     "outlook_total_m_navd88": -0.701,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T05:00Z",
      "tide_pred_m_navd88": -0.584,
-     "outlook_total_m_navd88": -0.611,
+     "outlook_total_m_navd88": -0.419,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T06:00Z",
      "tide_pred_m_navd88": -0.209,
-     "outlook_total_m_navd88": -0.236,
+     "outlook_total_m_navd88": -0.044,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T07:00Z",
      "tide_pred_m_navd88": 0.156,
-     "outlook_total_m_navd88": 0.129,
+     "outlook_total_m_navd88": 0.321,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T08:00Z",
      "tide_pred_m_navd88": 0.43,
-     "outlook_total_m_navd88": 0.403,
+     "outlook_total_m_navd88": 0.595,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T09:00Z",
      "tide_pred_m_navd88": 0.566,
-     "outlook_total_m_navd88": 0.539,
+     "outlook_total_m_navd88": 0.731,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T10:00Z",
      "tide_pred_m_navd88": 0.537,
-     "outlook_total_m_navd88": 0.51,
+     "outlook_total_m_navd88": 0.702,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T11:00Z",
      "tide_pred_m_navd88": 0.353,
-     "outlook_total_m_navd88": 0.326,
+     "outlook_total_m_navd88": 0.518,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T12:00Z",
      "tide_pred_m_navd88": 0.062,
-     "outlook_total_m_navd88": 0.035,
+     "outlook_total_m_navd88": 0.227,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T13:00Z",
      "tide_pred_m_navd88": -0.265,
-     "outlook_total_m_navd88": -0.292,
+     "outlook_total_m_navd88": -0.1,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T14:00Z",
      "tide_pred_m_navd88": -0.565,
-     "outlook_total_m_navd88": -0.592,
+     "outlook_total_m_navd88": -0.4,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T15:00Z",
      "tide_pred_m_navd88": -0.782,
-     "outlook_total_m_navd88": -0.809,
+     "outlook_total_m_navd88": -0.617,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T16:00Z",
      "tide_pred_m_navd88": -0.857,
-     "outlook_total_m_navd88": -0.884,
+     "outlook_total_m_navd88": -0.692,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T17:00Z",
      "tide_pred_m_navd88": -0.758,
-     "outlook_total_m_navd88": -0.785,
+     "outlook_total_m_navd88": -0.593,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T18:00Z",
      "tide_pred_m_navd88": -0.518,
-     "outlook_total_m_navd88": -0.545,
+     "outlook_total_m_navd88": -0.353,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T19:00Z",
      "tide_pred_m_navd88": -0.222,
-     "outlook_total_m_navd88": -0.249,
+     "outlook_total_m_navd88": -0.057,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T20:00Z",
      "tide_pred_m_navd88": 0.041,
-     "outlook_total_m_navd88": 0.014,
+     "outlook_total_m_navd88": 0.206,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T21:00Z",
      "tide_pred_m_navd88": 0.207,
-     "outlook_total_m_navd88": 0.18,
+     "outlook_total_m_navd88": 0.372,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T22:00Z",
      "tide_pred_m_navd88": 0.228,
-     "outlook_total_m_navd88": 0.201,
+     "outlook_total_m_navd88": 0.393,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     },
     {
      "t": "2026-12-21T23:00Z",
      "tide_pred_m_navd88": 0.087,
-     "outlook_total_m_navd88": 0.06,
+     "outlook_total_m_navd88": 0.252,
+     "mode": "OUTLOOK-PERSISTENCE",
+     "synthetic": true
+    },
+    {
+     "t": "2026-12-22T00:00Z",
+     "tide_pred_m_navd88": -0.181,
+     "outlook_total_m_navd88": -0.016,
+     "mode": "OUTLOOK-PERSISTENCE",
+     "synthetic": true
+    },
+    {
+     "t": "2026-12-22T01:00Z",
+     "tide_pred_m_navd88": -0.499,
+     "outlook_total_m_navd88": -0.334,
+     "mode": "OUTLOOK-PERSISTENCE",
+     "synthetic": true
+    },
+    {
+     "t": "2026-12-22T02:00Z",
+     "tide_pred_m_navd88": -0.788,
+     "outlook_total_m_navd88": -0.623,
      "mode": "OUTLOOK-PERSISTENCE",
      "synthetic": true
     }
@@ -1930,18 +1940,6 @@
    "latest_residual_m": null,
    "latest_residual_time": null,
    "hourly": [
-    {
-     "t": "2026-12-16T23:00Z",
-     "tide_pred_m_navd88": -0.652
-    },
-    {
-     "t": "2026-12-17T00:00Z",
-     "tide_pred_m_navd88": -0.725
-    },
-    {
-     "t": "2026-12-17T01:00Z",
-     "tide_pred_m_navd88": -0.671
-    },
     {
      "t": "2026-12-17T02:00Z",
      "tide_pred_m_navd88": -0.486
@@ -2413,6 +2411,18 @@
     {
      "t": "2026-12-21T23:00Z",
      "tide_pred_m_navd88": 0.287
+    },
+    {
+     "t": "2026-12-22T00:00Z",
+     "tide_pred_m_navd88": 0.086
+    },
+    {
+     "t": "2026-12-22T01:00Z",
+     "tide_pred_m_navd88": -0.231
+    },
+    {
+     "t": "2026-12-22T02:00Z",
+     "tide_pred_m_navd88": -0.545
     }
    ]
   }
